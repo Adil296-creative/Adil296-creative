@@ -1,16 +1,15 @@
-## Hi there 👋
+# Привет! 👋
 
-<!--
-**Adil296-creative/Adil296-creative** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Студент колледжа из Астаны, учу Python и делаю Telegram-ботов.
 
-Here are some ideas to get you started:
+## Что умею
+- Python: API, парсинг, файлы, автоматизация
+- Telegram-боты: магазины, платежи, рассылки
+- Git, деплой на сервер (Render)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Проекты
+- [python-practice](https://github.com/Adil296-creative/python-practice) — учебные проекты: конвертер валют, парсер, блокнот
+- [adil-tg-bot](https://github.com/Adil296-creative/adil-tg-bot) — Telegram-магазин с оплатой через Kaspi
+
+## Связь
+- Telegram: @Adil09com_bot
